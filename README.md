@@ -34,6 +34,27 @@ of your own screen.
 
 <br>
 
+<a href="https://github.com/laszlo-ratesic/omarchy-blackbox">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/blackbox-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/blackbox-light.svg">
+    <img src="assets/blackbox-dark.svg" alt="BLACKBOX. An annual inspection, told as a story. For Omarchy: local, offline, no telemetry, v0.1.0. Open the repository." width="100%">
+  </picture>
+</a>
+
+<a href="https://github.com/laszlo-ratesic/omarchy-blackbox">
+  <img src="https://raw.githubusercontent.com/laszlo-ratesic/omarchy-blackbox/v0.1.0/docs/screenshots/overview.jpg" alt="BLACKBOX on a synthetic example machine: the title, a configuration ledger, a reward and the designation." width="100%">
+</a>
+
+BLACKBOX reads what your machine became over the year, then tells you about yourself: a narrated,
+paced presentation with rewards, a designation and shareable cards. It runs entirely on your machine,
+with no network access, no telemetry and no language model.
+
+[**Repository**](https://github.com/laszlo-ratesic/omarchy-blackbox) &nbsp;·&nbsp;
+[**v0.1.0**](https://github.com/laszlo-ratesic/omarchy-blackbox/releases/tag/v0.1.0)
+
+<br>
+
 ```
 // LAB NOTES
    linux desktops · wayland · gpu shaders · interface design · hardware that answers back
